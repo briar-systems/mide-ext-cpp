@@ -2,5 +2,6 @@ id      = "cpp"
 name    = "C++"
 version = "0.1.0"
 about   = "C++: coloring, the language server and format"
+mide    = "0.3.0"
 api     = 1
 runs    = ["clangd", "clang-format"]
